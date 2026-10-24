@@ -15,12 +15,14 @@ import org.junit.Test
 class VolumeDtoParsingTest {
     // DTOs are decoded with the Json injected by the host app (parseAs -> jsonInstance),
     // not KavitaHelper.json. Mirror the host config (Mihon/Komikku AppModule).
-    private val json = Json {
-        ignoreUnknownKeys = true
-        explicitNulls = false
-    }
+    private val json =
+        Json {
+            ignoreUnknownKeys = true
+            explicitNulls = false
+        }
 
-    private fun volumesJson(coverFields: String) = """
+    private fun volumesJson(coverFields: String) =
+        """
         [{
           "id": 1, "minNumber": 1.0, "maxNumber": 1.0, "name": "1",
           "pages": 20, "pagesRead": 0,
@@ -34,7 +36,7 @@ class VolumeDtoParsingTest {
             "releaseDate": "0001-01-01T00:00:00"
           }]
         }]
-    """.trimIndent()
+        """.trimIndent()
 
     @Test
     fun `parses new image pipeline response`() {
