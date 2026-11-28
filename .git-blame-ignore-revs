@@ -1,0 +1,4 @@
+# Format-only commits (git config blame.ignoreRevsFile .git-blame-ignore-revs)
+# Full 40-character hashes required.
+
+77aba3162126f94d9c0410414e67c7ec96cd5fe7
