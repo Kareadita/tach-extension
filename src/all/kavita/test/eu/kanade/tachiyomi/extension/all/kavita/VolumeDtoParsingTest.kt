@@ -13,11 +13,10 @@ import org.junit.Test
  * on VolumeDto/ChapterDto. Both server shapes must keep parsing.
  */
 class VolumeDtoParsingTest {
-    // Same settings as KavitaHelper.json
+    // DTOs are decoded with the Json injected by the host app (parseAs -> jsonInstance),
+    // not KavitaHelper.json. Mirror the host config (Mihon/Komikku AppModule).
     private val json = Json {
-        isLenient = true
         ignoreUnknownKeys = true
-        coerceInputValues = true
         explicitNulls = false
     }
 
